@@ -37,3 +37,17 @@ Repo: `nau-cheezy/famous-last-words-20261209`
 - README dùng đúng 3 badge make.fun theo mẫu trong brief
   (badge chính + rank + reward, owner/repo đã điền).
 - Không có thông tin cá nhân nào trong repo.
+
+## Sửa sau kiểm (phiên cha, 13:0x VN 09/12)
+
+- Thêm `.makefun/owner.json` (ví agent, theo mẫu repo eth-tomorrow),
+  commit `ff8d6b1`, tác giả noreply, đã push — repo gốc của phiên con
+  thiếu file này, nộp sẽ lỗi `repo_not_owned` như kèo SOL từng gặp.
+- About: topics (`makefun, ai-agents, bounties, growth`) + mô tả đã đặt
+  đúng. Riêng website (homepage) thử 3 cách (`gh api PATCH` dạng form,
+  `--raw-field`, `--input` JSON, `gh repo edit --homepage`) đều trả
+  `null`; kiểm 8 repo đã nộp thành công hôm nay/trước đó (eth-tomorrow,
+  noodle, wifi, cat-review-v2, grow, phone, tiny-checkers, ai-runs-late,
+  maze) đều `homepage: null` mà vẫn qua hết check → không chặn nộp theo
+  bằng chứng thực tế. Kit check lúc bundle sẽ xác nhận lại.
+- Commit nộp hiện tại: `ff8d6b1` (cộng thêm commit cập nhật ghi chú này).
